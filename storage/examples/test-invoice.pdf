@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1204 >>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 50 800 Tm (FAKTURA VAT) Tj
+1 0 0 1 50 782 Tm () Tj
+1 0 0 1 50 764 Tm (Nr: FV 123/2025) Tj
+1 0 0 1 50 746 Tm () Tj
+1 0 0 1 50 728 Tm (Sprzedawca:) Tj
+1 0 0 1 50 710 Tm (Firma Testowa Sp. z o.o.) Tj
+1 0 0 1 50 692 Tm (ul. Testowa 1, 00-001 Warszawa) Tj
+1 0 0 1 50 674 Tm (NIP: 123-456-78-90) Tj
+1 0 0 1 50 656 Tm () Tj
+1 0 0 1 50 638 Tm (Nabywca:) Tj
+1 0 0 1 50 620 Tm (Jan Kowalski) Tj
+1 0 0 1 50 602 Tm (ul. Klienta 5, 00-002 Krakow) Tj
+1 0 0 1 50 584 Tm () Tj
+1 0 0 1 50 566 Tm (Data wystawienia: 15.01.2025) Tj
+1 0 0 1 50 548 Tm (Data sprzedazy:     15.01.2025) Tj
+1 0 0 1 50 530 Tm () Tj
+1 0 0 1 50 512 Tm (----------------------------------------) Tj
+1 0 0 1 50 494 Tm (Nazwa                    Ilosc  Cena    Wartosc) Tj
+1 0 0 1 50 476 Tm (----------------------------------------) Tj
+1 0 0 1 50 458 Tm (Usluga programistyczna   2      500.00  1 000.00) Tj
+1 0 0 1 50 440 Tm (Konsultacja IT           1      250.00  250.00) Tj
+1 0 0 1 50 422 Tm (----------------------------------------) Tj
+1 0 0 1 50 404 Tm (Razem do zaplaty:       1 250.00 zl) Tj
+1 0 0 1 50 386 Tm () Tj
+1 0 0 1 50 368 Tm (Metoda platnosci: przelew) Tj
+1 0 0 1 50 350 Tm (Termin platnosci: 29.01.2025) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001497 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1567
+%%EOF

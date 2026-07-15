@@ -1,0 +1,327 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Invoice OCR API",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/api/kontrahenci": {
+            "get": {
+                "tags": [
+                    "Kontrahenci"
+                ],
+                "summary": "Lista wszystkich kontrahentów",
+                "operationId": "9b740593dc02cd8d1fc585beaf4586db",
+                "responses": {
+                    "200": {
+                        "description": "Paginated list of contractors"
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Kontrahenci"
+                ],
+                "summary": "Dodaj kontrahenta",
+                "operationId": "92192192d1eccfafaaae2ebaa276d113",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "name"
+                                ],
+                                "properties": {
+                                    "name": {
+                                        "type": "string"
+                                    },
+                                    "address": {
+                                        "type": "string"
+                                    },
+                                    "nip": {
+                                        "type": "string"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Contractor created"
+                    },
+                    "422": {
+                        "description": "Validation error"
+                    }
+                }
+            }
+        },
+        "/api/kontrahenci/{id}": {
+            "get": {
+                "tags": [
+                    "Kontrahenci"
+                ],
+                "summary": "Szczegóły kontrahenta",
+                "operationId": "79272fc8c950910e8cf67072e9684a0e",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Contractor details"
+                    },
+                    "404": {
+                        "description": "Not found"
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Kontrahenci"
+                ],
+                "summary": "Edytuj kontrahenta",
+                "operationId": "ff2b82e58ef55c9832216c9eabbae45a",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "properties": {
+                                    "name": {
+                                        "type": "string"
+                                    },
+                                    "address": {
+                                        "type": "string"
+                                    },
+                                    "nip": {
+                                        "type": "string"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Contractor updated"
+                    },
+                    "404": {
+                        "description": "Not found"
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Kontrahenci"
+                ],
+                "summary": "Usuń kontrahenta",
+                "operationId": "8af8986907cef215d57c49ba2811c792",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Contractor deleted"
+                    },
+                    "404": {
+                        "description": "Not found"
+                    }
+                }
+            }
+        },
+        "/api/faktury": {
+            "get": {
+                "tags": [
+                    "Faktury"
+                ],
+                "summary": "Lista wszystkich faktur",
+                "operationId": "ba62cbf534102bb2cb7b4aa5644be0f0",
+                "responses": {
+                    "200": {
+                        "description": "Paginated list of invoices"
+                    }
+                }
+            }
+        },
+        "/api/faktury/upload": {
+            "post": {
+                "tags": [
+                    "Faktury"
+                ],
+                "summary": "Prześlij i przetwórz fakturę",
+                "operationId": "9d8618b7291c61f3e07c3c1126ec616a",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "required": [
+                                    "file"
+                                ],
+                                "properties": {
+                                    "file": {
+                                        "description": "PDF, JPG or PNG file",
+                                        "type": "file"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Invoice processed successfully"
+                    },
+                    "422": {
+                        "description": "Validation error"
+                    }
+                }
+            }
+        },
+        "/api/faktury/{id}": {
+            "get": {
+                "tags": [
+                    "Faktury"
+                ],
+                "summary": "Szczegóły faktury",
+                "operationId": "10a9c05f2257bfb6a4b275b1a031e892",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Invoice details"
+                    },
+                    "404": {
+                        "description": "Not found"
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Faktury"
+                ],
+                "summary": "Edytuj fakturę",
+                "operationId": "200fd3cda6069bbd3134925a832f4e91",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "properties": {
+                                    "invoice_number": {
+                                        "type": "string"
+                                    },
+                                    "issue_date": {
+                                        "type": "string",
+                                        "format": "date"
+                                    },
+                                    "sale_date": {
+                                        "type": "string",
+                                        "format": "date"
+                                    },
+                                    "total_amount": {
+                                        "type": "number"
+                                    },
+                                    "currency": {
+                                        "type": "string"
+                                    },
+                                    "payment_method": {
+                                        "type": "string"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Invoice updated"
+                    },
+                    "404": {
+                        "description": "Not found"
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Faktury"
+                ],
+                "summary": "Usuń fakturę",
+                "operationId": "0d14a7ecc4295611a0a9437269a24180",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Invoice deleted"
+                    },
+                    "404": {
+                        "description": "Not found"
+                    }
+                }
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Kontrahenci",
+            "description": "Kontrahenci"
+        },
+        {
+            "name": "Faktury",
+            "description": "Faktury"
+        }
+    ]
+}
